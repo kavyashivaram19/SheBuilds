@@ -50,3 +50,21 @@ AI tools were used for guidance, understanding concepts, debugging and improving
 
 ## Author
 Individual Academic Project – Income & Expense Tracker
+
+## Live Demo
+
+https://kavyashivaram19.github.io/SheBuilds/
+
+## Screenshots
+
+### Dashboard
+![Dashboard](screenshots/dashboard.png)
+
+### Add Transaction
+![Transaction Form](screenshots/form.png)
+
+### Transaction History
+![History](screenshots/history.png)
+
+### Filter Transactions
+![Filter](screenshots/filter.png)
