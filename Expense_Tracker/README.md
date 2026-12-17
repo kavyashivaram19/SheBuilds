@@ -50,3 +50,8 @@ AI tools were used for guidance, understanding concepts, debugging and improving
 
 ## Author
 Individual Academic Project – Income & Expense Tracker
+
+![Dashboard](screenshots/dashboard.png)
+![Add Transaction](screenshots/form.png)
+![History](screenshots/history.png)
+![Filter](screenshots/filter.png)
